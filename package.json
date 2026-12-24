@@ -9,7 +9,7 @@
     "gridfs-stream": "^1.1.1",
     "mongoose": "^7.2.2",
     "multer": "^1.4.5-lts.1",
-    "nodemon": "^2.0.22",
+    "nodemon": "^3.1.14",
     "path": "^0.12.7"
   }
 }
